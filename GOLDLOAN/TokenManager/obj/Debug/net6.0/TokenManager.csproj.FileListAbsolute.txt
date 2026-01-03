@@ -1,0 +1,96 @@
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\sample\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\sample\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\sample\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\sample\GOLDLOAN\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll

@@ -1,0 +1,653 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\posttakeoverloanrejectapproval\\takeoverrejectapprovalapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\posttakeoverloanrejectapproval\\takeoverrejectapprovalapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\posttakeoverloanrejectapproval\\loanreversalfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\posttakeoverloanrejectapproval\\loanreversalfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\amountchecking\\amountcheckingapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\amountchecking\\amountcheckingapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\customerloanlimitchecking\\customerloanlimitapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\customerloanlimitchecking\\customerloanlimitapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\glmodel\\cashtransactionall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\glmodel\\cashtransactionall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\posttakeoverloanrequest\\takeoverloanrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\posttakeoverloanrequest\\takeoverloanrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\branchwisecashbalance\\branchwiseapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\branchwisecashbalance\\branchwiseapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\cashlimitchecking\\cashlimitapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\cashlimitchecking\\cashlimitapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\glmodel\\modelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\glmodel\\modelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\posttakeoverloanrequest\\takeoverloanrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\posttakeoverloanrequest\\takeoverloanrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\postloanreversal\\postloanreversalapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\postloanreversal\\postloanreversalapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\puttakeoverloanrecommend\\putrecommendapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\puttakeoverloanrecommend\\putrecommendapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\dateformat\\loanno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\dateformat\\loanno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\basicapis\\basicapisapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\basicapis\\basicapisapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\branchwisecashbalance\\branchwisedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\branchwisecashbalance\\branchwisedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\branchwisecashbalance\\branchwiserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\branchwisecashbalance\\branchwiserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\dateformat\\removespecialcharacter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\dateformat\\removespecialcharacter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\dateformat\\datefunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\dateformat\\datefunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\dateformat\\convertdateformat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\dateformat\\convertdateformat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\employeecode\\employeeapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\employeecode\\employeeapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\getminio\\getminioapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\getminio\\getminioapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\getmodeoftransfer\\modeoftransferapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\getmodeoftransfer\\modeoftransferapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\getsettlementotp\\settlementotpapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\getsettlementotp\\settlementotpapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\gettakeoverdocument\\gettakeoverdocumentapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\gettakeoverdocument\\gettakeoverdocumentapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\gettakeoverloanapproval\\takeoverapprovalapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\gettakeoverloanapproval\\takeoverapprovalapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\gettakeoverloanrecommend\\getrecommendapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\gettakeoverloanrecommend\\getrecommendapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\gllogout\\gllogoutapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\gllogout\\gllogoutapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\lendrateamount\\lendrateapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\lendrateamount\\lendrateapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\loanreversalget\\loanreversalgetapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\loanreversalget\\loanreversalgetapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\miniosakhi\\minioupload06api.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\miniosakhi\\minioupload06api.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\miniovaisakh\\miniouploadnewapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\miniovaisakh\\miniouploadnewapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\uploadtakeoverdocument\\uploadtakeoverapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\uploadtakeoverdocument\\uploadtakeoverapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\uploadminio\\uploadminioapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\uploadminio\\uploadminioapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\settlementotpconfirmation\\settlementotpapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\settlementotpconfirmation\\settlementotpapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\modelclass\\baseapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\modelclass\\baseapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\glmodel\\viewcashbalancemaben.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\glmodel\\viewcashbalancemaben.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|e:\\takeoverloan_live\\mabengoldloan\\goldloan\\goldloan\\glmodel\\transactionall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD8BC21-A5BA-42C4-B163-C58C49D54C9A}|GOLDLOAN\\GOLDLOAN.csproj|solutionrelative:goldloan\\glmodel\\transactionall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "loanReversalFunction.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\PostTakeOverLoanRejectApproval\\loanReversalFunction.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\PostTakeOverLoanRejectApproval\\loanReversalFunction.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\PostTakeOverLoanRejectApproval\\loanReversalFunction.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\PostTakeOverLoanRejectApproval\\loanReversalFunction.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T10:00:19.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CashTransactionAll.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\GLModel\\CashTransactionAll.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\GLModel\\CashTransactionAll.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\GLModel\\CashTransactionAll.cs",
+              "RelativeToolTip": "GOLDLOAN\\GLModel\\CashTransactionAll.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T09:44:45.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TakeoverLoanRequestApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\PostTakeOverLoanRequest\\TakeoverLoanRequestApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\PostTakeOverLoanRequest\\TakeoverLoanRequestApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\PostTakeOverLoanRequest\\TakeoverLoanRequestApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\PostTakeOverLoanRequest\\TakeoverLoanRequestApi.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAAAMAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T09:06:01.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AmountcheckingApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\AmountChecking\\AmountcheckingApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\AmountChecking\\AmountcheckingApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\AmountChecking\\AmountcheckingApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\AmountChecking\\AmountcheckingApi.cs",
+              "ViewState": "AQIAAFwAAAAAAAAAAAAswCsAAAD8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T06:07:33.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerLoanLimitApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\CustomerLoanLimitChecking\\CustomerLoanLimitApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\CustomerLoanLimitChecking\\CustomerLoanLimitApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\CustomerLoanLimitChecking\\CustomerLoanLimitApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\CustomerLoanLimitChecking\\CustomerLoanLimitApi.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:37:28.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TakeoverRejectApprovalApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\PostTakeOverLoanRejectApproval\\TakeoverRejectApprovalApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\PostTakeOverLoanRejectApproval\\TakeoverRejectApprovalApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\PostTakeOverLoanRejectApproval\\TakeoverRejectApprovalApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\PostTakeOverLoanRejectApproval\\TakeoverRejectApprovalApi.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAIAwwB0AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T09:23:05.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CashLimitApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\CashLimitChecking\\CashLimitApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\CashLimitChecking\\CashLimitApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\CashLimitChecking\\CashLimitApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\CashLimitChecking\\CashLimitApi.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAmwFkAAACbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T06:07:22.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ModelContext.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\GLModel\\ModelContext.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\GLModel\\ModelContext.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\GLModel\\ModelContext.cs",
+              "RelativeToolTip": "GOLDLOAN\\GLModel\\ModelContext.cs",
+              "ViewState": "AQIAACsAAAAAAAAAAAAYwCYBAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T10:40:49.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BranchwiseApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\BranchWiseCashBalance\\BranchwiseApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\BranchWiseCashBalance\\BranchwiseApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\BranchWiseCashBalance\\BranchwiseApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\BranchWiseCashBalance\\BranchwiseApi.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:31:42.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\Program.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\Program.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\Program.cs",
+              "RelativeToolTip": "GOLDLOAN\\Program.cs",
+              "ViewState": "AQIAAFoDAAAAAAAAAAAwwG0DAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T08:58:30.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.Config",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\App.Config",
+              "RelativeDocumentMoniker": "GOLDLOAN\\App.Config",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\App.Config",
+              "RelativeToolTip": "GOLDLOAN\\App.Config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-11T10:40:01.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TakeoverLoanRequest.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\PostTakeOverLoanRequest\\TakeoverLoanRequest.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\PostTakeOverLoanRequest\\TakeoverLoanRequest.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\PostTakeOverLoanRequest\\TakeoverLoanRequest.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\PostTakeOverLoanRequest\\TakeoverLoanRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T12:51:34.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PostLoanReversalApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\PostLoanReversal\\PostLoanReversalApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\PostLoanReversal\\PostLoanReversalApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\PostLoanReversal\\PostLoanReversalApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\PostLoanReversal\\PostLoanReversalApi.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACwAAABHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:37:28.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoanNo.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\DateFormat\\LoanNo.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\DateFormat\\LoanNo.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\DateFormat\\LoanNo.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\DateFormat\\LoanNo.cs",
+              "ViewState": "AQIAAIIAAAAAAAAAAIBJwIAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T08:47:36.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PutRecommendApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\PuttakeoverloanRecommend\\PutRecommendApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\PuttakeoverloanRecommend\\PutRecommendApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\PuttakeoverloanRecommend\\PutRecommendApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\PuttakeoverloanRecommend\\PutRecommendApi.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAswC8AAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T09:54:43.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BasicApisAPI.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\BasicApis\\BasicApisAPI.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\BasicApis\\BasicApisAPI.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\BasicApis\\BasicApisAPI.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\BasicApis\\BasicApisAPI.cs",
+              "ViewState": "AQIAAEcAAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T09:21:36.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BranchWiseData.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\BranchWiseCashBalance\\BranchWiseData.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\BranchWiseCashBalance\\BranchWiseData.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\BranchWiseCashBalance\\BranchWiseData.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\BranchWiseCashBalance\\BranchWiseData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:32:38.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BranchwiseRequest.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\BranchWiseCashBalance\\BranchwiseRequest.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\BranchWiseCashBalance\\BranchwiseRequest.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\BranchWiseCashBalance\\BranchwiseRequest.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\BranchWiseCashBalance\\BranchwiseRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:33:06.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RemoveSpecialCharacter.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\DateFormat\\RemoveSpecialCharacter.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\DateFormat\\RemoveSpecialCharacter.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\DateFormat\\RemoveSpecialCharacter.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\DateFormat\\RemoveSpecialCharacter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T09:21:00.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DateFunctions.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\DateFormat\\DateFunctions.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\DateFormat\\DateFunctions.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\DateFormat\\DateFunctions.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\DateFormat\\DateFunctions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T09:20:55.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ConvertDateFormat.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\DateFormat\\ConvertDateFormat.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\DateFormat\\ConvertDateFormat.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\DateFormat\\ConvertDateFormat.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\DateFormat\\ConvertDateFormat.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T09:20:53.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ModeoftransferApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\GetModeofTransfer\\ModeoftransferApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\GetModeofTransfer\\ModeoftransferApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\GetModeofTransfer\\ModeoftransferApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\GetModeofTransfer\\ModeoftransferApi.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:37:28.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "settlementOtpApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\GetSettlementOtp\\settlementOtpApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\GetSettlementOtp\\settlementOtpApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\GetSettlementOtp\\settlementOtpApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\GetSettlementOtp\\settlementOtpApi.cs",
+              "ViewState": "AQIAADUAAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:37:28.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GetRecommendApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\GetTakeOverLoanRecommend\\GetRecommendApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\GetTakeOverLoanRecommend\\GetRecommendApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\GetTakeOverLoanRecommend\\GetRecommendApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\GetTakeOverLoanRecommend\\GetRecommendApi.cs",
+              "ViewState": "AQIAAD4AAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:37:28.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "GlLogoutApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\GlLogout\\GlLogoutApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\GlLogout\\GlLogoutApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\GlLogout\\GlLogoutApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\GlLogout\\GlLogoutApi.cs",
+              "ViewState": "AQIAAC4AAAAAAAAAAAAcwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T09:19:21.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GetMinioApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\GetMinio\\GetMinioApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\GetMinio\\GetMinioApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\GetMinio\\GetMinioApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\GetMinio\\GetMinioApi.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:37:28.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EmployeeApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\EmployeeCode\\EmployeeApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\EmployeeCode\\EmployeeApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\EmployeeCode\\EmployeeApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\EmployeeCode\\EmployeeApi.cs",
+              "ViewState": "AQIAACwAAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:37:28.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MinioUpload06Api.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\MINIOSAKHI\\MinioUpload06Api.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\MINIOSAKHI\\MinioUpload06Api.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\MINIOSAKHI\\MinioUpload06Api.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\MINIOSAKHI\\MinioUpload06Api.cs",
+              "ViewState": "AQIAAJsAAAAAAAAAAAAuwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T09:18:51.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MinioUploadNewApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\MINIOVAISAKH\\MinioUploadNewApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\MINIOVAISAKH\\MinioUploadNewApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\MINIOVAISAKH\\MinioUploadNewApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\MINIOVAISAKH\\MinioUploadNewApi.cs",
+              "ViewState": "AQIAAH0AAAAAAAAAAAAIwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T09:18:34.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LendRateApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\LendRateAmount\\LendRateApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\LendRateAmount\\LendRateApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\LendRateAmount\\LendRateApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\LendRateAmount\\LendRateApi.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:37:28.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GettakeoverdocumentApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\Gettakeoverdocument\\GettakeoverdocumentApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\Gettakeoverdocument\\GettakeoverdocumentApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\Gettakeoverdocument\\GettakeoverdocumentApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\Gettakeoverdocument\\GettakeoverdocumentApi.cs",
+              "ViewState": "AQIAAFwAAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:37:28.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TakeoverApprovalApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\GetTakeoverLoanApproval\\TakeoverApprovalApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\GetTakeoverLoanApproval\\TakeoverApprovalApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\GetTakeoverLoanApproval\\TakeoverApprovalApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\GetTakeoverLoanApproval\\TakeoverApprovalApi.cs",
+              "ViewState": "AQIAABABAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T09:22:44.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SettlementOtpApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\SettlementOtpConfirmation\\SettlementOtpApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\SettlementOtpConfirmation\\SettlementOtpApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\SettlementOtpConfirmation\\SettlementOtpApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\SettlementOtpConfirmation\\SettlementOtpApi.cs",
+              "ViewState": "AQIAAGgAAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:37:28.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LoanReversalGetApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\LoanReversalGet\\LoanReversalGetApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\LoanReversalGet\\LoanReversalGetApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\LoanReversalGet\\LoanReversalGetApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\LoanReversalGet\\LoanReversalGetApi.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:37:28.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UploadtakeoverApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\Uploadtakeoverdocument\\UploadtakeoverApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\Uploadtakeoverdocument\\UploadtakeoverApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\Uploadtakeoverdocument\\UploadtakeoverApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\Uploadtakeoverdocument\\UploadtakeoverApi.cs",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAmwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:37:28.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UploadMinioApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\UPLOADMINIO\\UploadMinioApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\UPLOADMINIO\\UploadMinioApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\UPLOADMINIO\\UploadMinioApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\UPLOADMINIO\\UploadMinioApi.cs",
+              "ViewState": "AQIAAJUAAAAAAAAAAAAIwAkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T10:02:14.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BaseApi.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\BaseApi.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\ModelClass\\BaseApi.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\ModelClass\\BaseApi.cs",
+              "RelativeToolTip": "GOLDLOAN\\ModelClass\\BaseApi.cs",
+              "ViewState": "AQIAAL0AAAAAAAAAAAAkwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:37:28.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TransactionAll.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\GLModel\\TransactionAll.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\GLModel\\TransactionAll.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\GLModel\\TransactionAll.cs",
+              "RelativeToolTip": "GOLDLOAN\\GLModel\\TransactionAll.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T05:17:52.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ViewCashBalanceMaben.cs",
+              "DocumentMoniker": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\GLModel\\ViewCashBalanceMaben.cs",
+              "RelativeDocumentMoniker": "GOLDLOAN\\GLModel\\ViewCashBalanceMaben.cs",
+              "ToolTip": "E:\\TAKEOVERLOAN_LIVE\\mabengoldloan\\GOLDLOAN\\GOLDLOAN\\GLModel\\ViewCashBalanceMaben.cs",
+              "RelativeToolTip": "GOLDLOAN\\GLModel\\ViewCashBalanceMaben.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T04:27:58.248Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,909 @@
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.Development.json
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.json
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.exe
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll.config
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.deps.json
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.runtimeconfig.json
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.pdb
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Confluent.Kafka.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Crc32.NET.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Humanizer.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Minio.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.Linq.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos6-librdkafka.so
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos7-librdkafka.so
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-1_1-x64.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libssl-1_1-x64.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-1_1.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libssl-1_1.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\IMPSHelper.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Contracts.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Hosting.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Integrations.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Logger.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Monitoring.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.pdb
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.AssemblyReference.cache
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.GeneratedMSBuildEditorConfig.editorconfig
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfoInputs.cache
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfo.cs
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.CoreCompileInputs.cache
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cs
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cache
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.build.json
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.development.json
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.GOLDLOAN.Microsoft.AspNetCore.StaticWebAssets.props
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.build.GOLDLOAN.props
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.GOLDLOAN.props
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.GOLDLOAN.props
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.pack.json
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\scopedcss\bundle\GOLDLOAN.styles.css
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.Up2Date
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\refint\GOLDLOAN.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.pdb
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.genruntimeconfig.cache
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\ref\GOLDLOAN.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.Development.json
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.json
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.exe
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll.config
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.deps.json
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.runtimeconfig.json
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.pdb
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Confluent.Kafka.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Crc32.NET.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Humanizer.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Minio.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.Linq.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Text.Json.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos6-librdkafka.so
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos7-librdkafka.so
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\IMPSHelper.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Contracts.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Hosting.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Integrations.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Logger.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Monitoring.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.pdb
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.AssemblyReference.cache
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.GeneratedMSBuildEditorConfig.editorconfig
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfoInputs.cache
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfo.cs
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.CoreCompileInputs.cache
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cs
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cache
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.build.json
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.development.json
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.GOLDLOAN.Microsoft.AspNetCore.StaticWebAssets.props
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.build.GOLDLOAN.props
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.GOLDLOAN.props
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.GOLDLOAN.props
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.pack.json
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\scopedcss\bundle\GOLDLOAN.styles.css
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.Up2Date
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.dll
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\refint\GOLDLOAN.dll
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.pdb
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.genruntimeconfig.cache
+D:\sample\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\ref\GOLDLOAN.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libssl-3-x64.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-3.dll
+D:\sample\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libssl-3.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.Development.json
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.json
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.exe
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll.config
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.deps.json
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.runtimeconfig.json
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.pdb
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Confluent.Kafka.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Crc32.NET.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Humanizer.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Minio.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.Linq.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Text.Json.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos6-librdkafka.so
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos7-librdkafka.so
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libssl-3-x64.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-3.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libssl-3.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\IMPSHelper.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Contracts.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Hosting.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Integrations.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Logger.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Monitoring.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.pdb
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.AssemblyReference.cache
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.GeneratedMSBuildEditorConfig.editorconfig
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfoInputs.cache
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfo.cs
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.CoreCompileInputs.cache
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cs
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cache
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.build.json
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.development.json
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.GOLDLOAN.Microsoft.AspNetCore.StaticWebAssets.props
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.build.GOLDLOAN.props
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.GOLDLOAN.props
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.GOLDLOAN.props
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.pack.json
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\scopedcss\bundle\GOLDLOAN.styles.css
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.Up2Date
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\refint\GOLDLOAN.dll
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.pdb
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.genruntimeconfig.cache
+D:\DOWNGRADEDTAKEOVER\GOLDLOAN\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\ref\GOLDLOAN.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.Development.json
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.json
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.exe
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll.config
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.deps.json
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.runtimeconfig.json
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.pdb
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Confluent.Kafka.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Crc32.NET.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Humanizer.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Minio.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.Linq.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Text.Json.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos6-librdkafka.so
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos7-librdkafka.so
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libssl-3-x64.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-3.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libssl-3.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\IMPSHelper.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Contracts.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Hosting.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Integrations.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Logger.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Monitoring.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.pdb
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.AssemblyReference.cache
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.GeneratedMSBuildEditorConfig.editorconfig
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfoInputs.cache
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfo.cs
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.CoreCompileInputs.cache
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cs
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cache
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.build.json
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.development.json
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.GOLDLOAN.Microsoft.AspNetCore.StaticWebAssets.props
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.build.GOLDLOAN.props
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.GOLDLOAN.props
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.GOLDLOAN.props
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.pack.json
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\scopedcss\bundle\GOLDLOAN.styles.css
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.Up2Date
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\refint\GOLDLOAN.dll
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.pdb
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.genruntimeconfig.cache
+D:\DOWNGRADEDTAKEOVER\DOWNGRADEDTAKEOVER\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\ref\GOLDLOAN.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.Development.json
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.json
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.exe
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll.config
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.deps.json
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.runtimeconfig.json
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.pdb
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Confluent.Kafka.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Crc32.NET.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Humanizer.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Minio.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.Linq.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Text.Json.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos6-librdkafka.so
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos7-librdkafka.so
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libssl-3-x64.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-3.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libssl-3.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\IMPSHelper.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Contracts.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Hosting.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Integrations.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Logger.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Monitoring.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.pdb
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.AssemblyReference.cache
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.GeneratedMSBuildEditorConfig.editorconfig
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfoInputs.cache
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfo.cs
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.CoreCompileInputs.cache
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cs
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cache
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.build.json
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.development.json
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.GOLDLOAN.Microsoft.AspNetCore.StaticWebAssets.props
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.build.GOLDLOAN.props
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.GOLDLOAN.props
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.GOLDLOAN.props
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.pack.json
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\scopedcss\bundle\GOLDLOAN.styles.css
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.Up2Date
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\refint\GOLDLOAN.dll
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.pdb
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.genruntimeconfig.cache
+D:\TAKEOVERLOANLIVE_GIT\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\ref\GOLDLOAN.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.Development.json
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.json
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.exe
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll.config
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.deps.json
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.runtimeconfig.json
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.pdb
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Confluent.Kafka.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Crc32.NET.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Humanizer.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Minio.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.Linq.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Text.Json.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos6-librdkafka.so
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos7-librdkafka.so
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libssl-3-x64.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-3.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libssl-3.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\IMPSHelper.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Contracts.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Hosting.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Integrations.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Logger.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Monitoring.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.pdb
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.AssemblyReference.cache
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.GeneratedMSBuildEditorConfig.editorconfig
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfoInputs.cache
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfo.cs
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.CoreCompileInputs.cache
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cs
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cache
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.build.json
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.development.json
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.GOLDLOAN.Microsoft.AspNetCore.StaticWebAssets.props
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.build.GOLDLOAN.props
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.GOLDLOAN.props
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.GOLDLOAN.props
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.pack.json
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\scopedcss\bundle\GOLDLOAN.styles.css
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.Up2Date
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\refint\GOLDLOAN.dll
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.pdb
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.genruntimeconfig.cache
+D:\TAKEOVERFORDR\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\ref\GOLDLOAN.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.Development.json
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.json
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.exe
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll.config
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.deps.json
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.runtimeconfig.json
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.pdb
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Confluent.Kafka.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Crc32.NET.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Humanizer.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Minio.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.Linq.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Text.Json.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos6-librdkafka.so
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos7-librdkafka.so
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libssl-3-x64.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-3.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libssl-3.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\IMPSHelper.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Contracts.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Hosting.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Integrations.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Logger.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Monitoring.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.pdb
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.AssemblyReference.cache
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.GeneratedMSBuildEditorConfig.editorconfig
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfoInputs.cache
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfo.cs
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.CoreCompileInputs.cache
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cs
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cache
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.build.json
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.development.json
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.GOLDLOAN.Microsoft.AspNetCore.StaticWebAssets.props
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.build.GOLDLOAN.props
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.GOLDLOAN.props
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.GOLDLOAN.props
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.pack.json
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\scopedcss\bundle\GOLDLOAN.styles.css
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.Up2Date
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\refint\GOLDLOAN.dll
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.pdb
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.genruntimeconfig.cache
+D:\PROJECTS\TAKEOVERLIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\ref\GOLDLOAN.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfo.cs
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.Development.json
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\appsettings.json
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.exe
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll.config
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.deps.json
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.runtimeconfig.json
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\GOLDLOAN.pdb
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Confluent.Kafka.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Crc32.NET.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Humanizer.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.OpenApi.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Minio.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Newtonsoft.Json.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\StackExchange.Redis.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Drawing.Common.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Reactive.Linq.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Security.Permissions.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Text.Json.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\System.Windows.Extensions.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos6-librdkafka.so
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\centos7-librdkafka.so
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\libssl-3-x64.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-3.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\libssl-3.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\IMPSHelper.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Contracts.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Hosting.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Integrations.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Logger.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.Monitoring.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\RedisCacheDemo.pdb
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\bin\Debug\net6.0\TokenManager.pdb
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.AssemblyReference.cache
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.GeneratedMSBuildEditorConfig.editorconfig
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.AssemblyInfoInputs.cache
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.CoreCompileInputs.cache
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cs
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.MvcApplicationPartsAssemblyInfo.cache
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.build.json
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.development.json
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.GOLDLOAN.Microsoft.AspNetCore.StaticWebAssets.props
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.build.GOLDLOAN.props
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.GOLDLOAN.props
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.GOLDLOAN.props
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\staticwebassets.pack.json
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\scopedcss\bundle\GOLDLOAN.styles.css
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.csproj.Up2Date
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\refint\GOLDLOAN.dll
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.pdb
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\GOLDLOAN.genruntimeconfig.cache
+E:\TAKEOVERLOAN_LIVE\mabengoldloan\GOLDLOAN\GOLDLOAN\obj\Debug\net6.0\ref\GOLDLOAN.dll

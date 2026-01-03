@@ -1,0 +1,60 @@
+D:\1GoldLoan\GOLDLOAN\mabengoldloan\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.deps.json
+D:\1GoldLoan\GOLDLOAN\mabengoldloan\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.dll
+D:\1GoldLoan\GOLDLOAN\mabengoldloan\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.pdb
+D:\1GoldLoan\GOLDLOAN\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.csproj.AssemblyReference.cache
+D:\1GoldLoan\GOLDLOAN\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\1GoldLoan\GOLDLOAN\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.AssemblyInfoInputs.cache
+D:\1GoldLoan\GOLDLOAN\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.AssemblyInfo.cs
+D:\1GoldLoan\GOLDLOAN\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.csproj.CoreCompileInputs.cache
+D:\1GoldLoan\GOLDLOAN\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.dll
+D:\1GoldLoan\GOLDLOAN\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\refint\RedisCacheDemo.dll
+D:\1GoldLoan\GOLDLOAN\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.pdb
+D:\1GoldLoan\GOLDLOAN\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\ref\RedisCacheDemo.dll
+E:\GOLDLOAN_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.deps.json
+E:\GOLDLOAN_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.dll
+E:\GOLDLOAN_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.pdb
+E:\GOLDLOAN_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.csproj.AssemblyReference.cache
+E:\GOLDLOAN_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.GeneratedMSBuildEditorConfig.editorconfig
+E:\GOLDLOAN_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.AssemblyInfoInputs.cache
+E:\GOLDLOAN_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.AssemblyInfo.cs
+E:\GOLDLOAN_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.csproj.CoreCompileInputs.cache
+E:\GOLDLOAN_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.dll
+E:\GOLDLOAN_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\refint\RedisCacheDemo.dll
+E:\GOLDLOAN_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.pdb
+E:\GOLDLOAN_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\ref\RedisCacheDemo.dll
+D:\MABEN_PROJECT_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.deps.json
+D:\MABEN_PROJECT_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.dll
+D:\MABEN_PROJECT_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.pdb
+D:\MABEN_PROJECT_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.csproj.AssemblyReference.cache
+D:\MABEN_PROJECT_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\MABEN_PROJECT_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.AssemblyInfoInputs.cache
+D:\MABEN_PROJECT_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.AssemblyInfo.cs
+D:\MABEN_PROJECT_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.csproj.CoreCompileInputs.cache
+D:\MABEN_PROJECT_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.dll
+D:\MABEN_PROJECT_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\refint\RedisCacheDemo.dll
+D:\MABEN_PROJECT_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.pdb
+D:\MABEN_PROJECT_GIT\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\ref\RedisCacheDemo.dll
+D:\GOLDLOAN TAKEOVER\mabengoldloan\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.deps.json
+D:\GOLDLOAN TAKEOVER\mabengoldloan\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.dll
+D:\GOLDLOAN TAKEOVER\mabengoldloan\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.pdb
+D:\GOLDLOAN TAKEOVER\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.csproj.AssemblyReference.cache
+D:\GOLDLOAN TAKEOVER\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\GOLDLOAN TAKEOVER\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.AssemblyInfoInputs.cache
+D:\GOLDLOAN TAKEOVER\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.AssemblyInfo.cs
+D:\GOLDLOAN TAKEOVER\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.csproj.CoreCompileInputs.cache
+D:\GOLDLOAN TAKEOVER\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.dll
+D:\GOLDLOAN TAKEOVER\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\refint\RedisCacheDemo.dll
+D:\GOLDLOAN TAKEOVER\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.pdb
+D:\GOLDLOAN TAKEOVER\mabengoldloan\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\ref\RedisCacheDemo.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.deps.json
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\RedisCacheDemo\bin\Debug\net8.0\RedisCacheDemo.pdb
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.csproj.AssemblyReference.cache
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.AssemblyInfoInputs.cache
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.AssemblyInfo.cs
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.csproj.CoreCompileInputs.cache
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\refint\RedisCacheDemo.dll
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\RedisCacheDemo.pdb
+D:\GOLDLOAN TAKEOVER\sample\GOLDLOAN\RedisCacheDemo\obj\Debug\net8.0\ref\RedisCacheDemo.dll

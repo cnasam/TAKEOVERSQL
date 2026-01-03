@@ -1,0 +1,84 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>0f3a9578-61fd-4efd-812b-54df909536f0</UserSecretsId>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="DLLUAT\**" />
+    <Compile Remove="ModelClass\Get SettlementOtp\**" />
+    <Content Remove="DLLUAT\**" />
+    <Content Remove="ModelClass\Get SettlementOtp\**" />
+    <EmbeddedResource Remove="DLLUAT\**" />
+    <EmbeddedResource Remove="ModelClass\Get SettlementOtp\**" />
+    <None Remove="DLLUAT\**" />
+    <None Remove="ModelClass\Get SettlementOtp\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Remove="App.Config" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Confluent.Kafka" Version="2.2.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="6.0.11" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="6.0.11">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="6.0.11">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.17.0" />
+    <PackageReference Include="Minio" Version="4.0.6" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
+    <PackageReference Include="Oracle.EntityFrameworkCore" Version="6.21.61" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.2.3" />
+    <PackageReference Include="System.Text.Json" Version="7.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\RedisCacheDemo\RedisCacheDemo.csproj" />
+    <ProjectReference Include="..\TokenManager\TokenManager.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="App.Config" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="GCSBUCKET">
+      <HintPath>C:\Users\100905\Desktop\GCSBUCKET.dll</HintPath>
+    </Reference>
+    <Reference Include="IMPSHelper">
+      <HintPath>DLLUAT\IMPSHelper.dll</HintPath>
+    </Reference>
+    <Reference Include="MACOM.Contracts">
+      <HintPath>DLLUAT\MACOM.Contracts.dll</HintPath>
+    </Reference>
+    <Reference Include="MACOM.Hosting">
+      <HintPath>DLLUAT\MACOM.Hosting.dll</HintPath>
+    </Reference>
+    <Reference Include="MACOM.Integrations">
+      <HintPath>DLLUAT\MACOM.Integrations.dll</HintPath>
+    </Reference>
+    <Reference Include="MACOM.Logger">
+      <HintPath>DLLUAT\MACOM.Logger.dll</HintPath>
+    </Reference>
+    <Reference Include="MACOM.Monitoring">
+      <HintPath>DLLUAT\MACOM.Monitoring.dll</HintPath>
+    </Reference>
+    <Reference Include="MACOM.SDK">
+      <HintPath>DLLUAT\MACOM.SDK.dll</HintPath>
+    </Reference>
+    <Reference Include="MACOM.SDK.Toolkit">
+      <HintPath>DLLUAT\MACOM.SDK.Toolkit.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
